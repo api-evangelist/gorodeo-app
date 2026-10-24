@@ -1,25 +1,98 @@
 aid: gorodeo-app
+
 name: Rodeo
-description: 'Rodeo is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio;
-  backed by seedcamp) and added to the network as a stub for full-pipeline profiling.'
+
+description: 'Rodeo was a career‑focused startup that offered job‑search tools and resources to help professionals advance. The platform has now closed, with all user data deleted as of 16 October 2026. Rodeo’s mission was to simplify career progression through a suite of applications and community support.'
+
 url: https://raw.githubusercontent.com/api-evangelist/gorodeo-app/refs/heads/main/apis.yml
+
 x-type: company
+
 x-source: harvest:vc-portfolio
-x-tier: stub
-x-tier-reason: harvest
+
+x-tier: profiled
+x-tier-reason: enrichment pass 2026-10-23 (modular-v1; was harvest)
+
 specificationVersion: '0.20'
+
 created: '2026-10-23'
+
 modified: '2026-10-23'
+
 tags:
 - Company
-apis: []
+- Career
+- JobSearch
+- Startup
+- Closed
+
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com
 - FN: APIs.json
   email: info@apis.io
-x-backed-by:
-- seedcamp
+
 common:
+- type: Spectral
+  url: rules/gorodeo-app-rules.yml
+- type: JSONLD
+  url: json-ld/gorodeo-app-context.jsonld
+- type: Vocabulary
+  url: vocabulary/gorodeo-app-vocabulary.yml
+- type: DataModel
+  url: data-model/gorodeo-app-data-model.yml
+- type: ErrorCatalog
+  url: errors/gorodeo-app-problem-types.yml
+- type: Conformance
+  url: conformance/gorodeo-app-conformance.yml
+- type: LLMsTxt
+  url: llms/gorodeo-app-llms.txt
+- type: AgentCard
+  url: a2a/gorodeo-app-a2a.yml
+- type: WellKnown
+  url: well-known/gorodeo-app-well-known.yml
+- type: Hosts
+  url: hosts/gorodeo-app-hosts.yml
+- type: Vendors
+  url: vendors/gorodeo-app-vendors.yml
+- type: TermsOfService
+  url: https://docs.gorodeo.app/introduction/legal/terms-of-use
+- type: PrivacyPolicy
+  url: https://docs.gorodeo.app/introduction/legal/privacy-policy
+- type: GettingStarted
+  url: https://docs.gorodeo.app/introduction/how-rodeo-works
+- type: Documentation
+  url: https://docs.gorodeo.app/
+- type: GitHubOrganization
+  url: https://github.com/gorodeo
+- type: DomainSecurity
+  url: security/gorodeo-app-domain-security.yml
 - type: Website
   url: http://gorodeo.app
+
+apis: []
+
+x-backed-by:
+- seedcamp
+
+x-coverage:
+  state: gated
+  reason: partner-login
+  method: derived
+  generated: '2026-10-23'
+  generator: derive-coverage.py (pre-flight evidence)
+  detail: >-
+    the company serves an API surface but requires credentials before any description of it can be read
+  evidence:
+  - url: https://docs.gorodeo.app/mcp
+    status: null
+  - url: https://api.gorodeo.app/mcp
+    status: 401
+  - url: http://gorodeo.app
+    status: 200
+x-enrichment:
+  date: '2026-10-23'
+  status: enriched
+  artifacts_added: 25
+  pass: modular-v1
+  engine: identity=local,contract=local,surfaces=local,docs=local,regulatory=local

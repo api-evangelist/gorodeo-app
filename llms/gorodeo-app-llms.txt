@@ -1,0 +1,45 @@
+# Rodeo
+
+> Your personal career agent.
+
+## Docs
+
+- [Welcome to Rodeo](https://docs.gorodeo.app/introduction/welcome-to-rodeo.md): Rodeo is an intelligent, personalised career guide helping you take control of your career.
+- [Why we built Rodeo](https://docs.gorodeo.app/introduction/why-we-built-rodeo.md): AI has broken the jobs market. Rodeo is trying to fix it.
+- [How it works](https://docs.gorodeo.app/introduction/how-it-works.md)
+- [Quickstart](https://docs.gorodeo.app/introduction/how-rodeo-works.md): Get started in less than a minute.
+- [FAQs](https://docs.gorodeo.app/faqs.md)
+- [What is Rodeo?](https://docs.gorodeo.app/what-is-rodeo.md)
+- [Onboarding call](https://docs.gorodeo.app/onboarding-call.md)
+- [Your agent, everywhere](https://docs.gorodeo.app/your-agent-everywhere.md): One agent, on the website, in your email, and on WhatsApp. Always available, wherever you are.
+- [Beyond dumb matching](https://docs.gorodeo.app/beyond-dumb-matching.md): Rodeo reads every posting and reasons about fit, the way you would — not keyword-matching, actual thinking.
+- [A reason, not just a result](https://docs.gorodeo.app/a-reason.md): Every match comes with the context you need to decide — what the job involves, the company, the people, the pay and progression.
+- [Application Tracker](https://docs.gorodeo.app/application-tracker.md)
+- [CV Tailoring](https://docs.gorodeo.app/cv-tailoring.md)
+- [Interview Preparation](https://docs.gorodeo.app/interview-preparation.md)
+- [Leaving school](https://docs.gorodeo.app/leaving-school.md)
+- [At university](https://docs.gorodeo.app/at-university.md)
+- [Graduating](https://docs.gorodeo.app/graduating.md)
+- [Recently graduated](https://docs.gorodeo.app/recently-graduated.md)
+- [Hiring with Rodeo](https://docs.gorodeo.app/hiring-with-Rodeo.md): Pre-screened candidates who've told us they want your role. No agency fee, no job ad, no CV pile.
+- [Overview to Guides](https://docs.gorodeo.app/overview.md): Browse our guides to help you find and get the job you want.
+- [The ultimate job search guide](https://docs.gorodeo.app/resources/the-ultimate-job-search-guide.md): Tools, tricks and strategies for turning job applications into interviews.
+- [How to figure out what job you want](https://docs.gorodeo.app/resources/how-to-figure-out-what-job-you-want.md): Help with changing jobs in 2026.
+- [How to write your CV](https://docs.gorodeo.app/resources/how-to-write-your-cv.md): A step-by-step guide to building your master CV and tailoring it for a specific job.
+- [How to write your cover letter](https://docs.gorodeo.app/resources/how-to-write-your-cover-letter.md): Learn how to write a base template that you can quickly tweak for every job.
+- [Reminders for your upcoming job interview](https://docs.gorodeo.app/resources/reminders-for-your-upcoming-job-interview.md): Game day guidance to help you smash the interview.
+- [Answer templates for the most common interview questions](https://docs.gorodeo.app/resources/answer-templates-for-the-most-common-interview-questions.md): Use these templates to help prepare your answers for your upcoming interview.
+- [How to handle interview nerves](https://docs.gorodeo.app/resources/how-to-handle-interview-nerves.md): Practical guidance that will ease your nerves come game day.
+- [Questions to ask at the end of an interview](https://docs.gorodeo.app/resources/questions-to-ask-at-the-end-of-an-interview.md): 40+ example questions and how to nail your response.
+- [What to do after your job interview](https://docs.gorodeo.app/resources/what-to-do-after-your-job-interview.md): Best practices including templates that will help you get job offers.
+- [How to manage job offers](https://docs.gorodeo.app/resources/How-to-manage-job-offers.md): Best practices to ensure you avoid any pitfalls.
+- [How to negotiate your salary before starting a new job](https://docs.gorodeo.app/resources/how-to-negotiate-your-salary-before-starting-a-new-job.md): A step-by-step guide to help you maximise your take-home pay in a new job.
+- [How to ask for a pay rise](https://docs.gorodeo.app/resources/How-to-ask-for-a-pay-rise.md): Strategies for success.
+- [The job market for lemons](https://docs.gorodeo.app/the-job-market-for-lemons.md)
+
+## Optional
+
+- [Go to Rodeo](https://gorodeo.app/)
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
